@@ -7,9 +7,8 @@ document.querySelectorAll('a').forEach(anchor => {
   });
 });
 
-// Button click
-document.querySelectorAll('button').forEach(btn => {
-  btn.addEventListener('click', () => {
-    alert("We’ll connect with you soon!");
-  });
+// Form submit
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  alert("Thank you! We'll get back to you soon.");
 });
